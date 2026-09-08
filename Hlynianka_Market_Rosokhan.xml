@@ -1,0 +1,692 @@
+<yml_catalog date="2026-09-05 13:21">
+<shop>
+<currencies>
+<currency id="UAH" rate="1"/>
+</currencies>
+<categories>
+<category id="1126">Колекція Декор</category>
+<category id="1086" parentId="1126">Набори Колекції Декор</category>
+<category id="1087" parentId="1126">Поштучний посуд Колекції Декор</category>
+<category id="1127">Колекція Ангоб</category>
+<category id="1089" parentId="1127">Набори Колекції Ангоб</category>
+<category id="1090" parentId="1127">Поштучний посуд Колекції Ангоб</category>
+<category id="1128">Колекція Гладка</category>
+<category id="1092" parentId="1128">Набори Колекції Гладка</category>
+<category id="1093" parentId="1128">Поштучний посуд Колекції Гладка</category>
+<category id="1129">Колекція Колосок</category>
+<category id="1095" parentId="1129">Набори Колекції Колосок</category>
+<category id="1096" parentId="1129">Поштучний посуд Колекції Колосок</category>
+<category id="1130">Колекція Магура</category>
+<category id="1098" parentId="1130">Поштучний посуд Колекції Магура</category>
+<category id="1099" parentId="1130">Набори Колекції Магура</category>
+<category id="1131">Колекція Шляхтянська</category>
+<category id="1102" parentId="1131">Набори колекції Шляхтянська</category>
+<category id="1103" parentId="1131">Поштучний посуд колекції Шляхтянська</category>
+<category id="1132">Колекція Росохан Білий</category>
+<category id="1105" parentId="1132">Набори Колекції Росохан Білий</category>
+<category id="1106" parentId="1132">Поштучний посуд Колекції Росохан Білий</category>
+<category id="1133">Колекція Росохан Синій</category>
+<category id="1108" parentId="1133">Набори Колекції Росохан Синій</category>
+<category id="1109" parentId="1133">Поштучний посуд Колекції Росохан Синій</category>
+<category id="1110">Скатертини з українським орнаментом</category>
+<category id="1111">Керамічні вази</category>
+  <category id="1200">Набори посуду</category>
+</categories>
+<offers>
+<offer>
+<id>834</id>
+<code>7007-1</code>
+<vendor_code>7007-1</vendor_code>
+<title>Набір керамічного посуду Hlynianka Росохан Білий на 2 особи (7007-1)</title>
+<url>https://hlynianka.com.ua/nabir-posudu-2-osoby-rosokhanbilyy/</url>
+<oldprice>5756</oldprice>
+<price>4428</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-31928953413037_+cf9f062390.png</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-11793961221543_+89fd7e9047.png</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-78520961170493_+c249ad9d65.png</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-36139595406905_+3796be3c66.png</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-96622495808508_+044a0d5d7d.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-88080476485949_+cd5baa9c53.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-50485285993203_+6fc950b444.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-50810443067435_+0a679e8917.png</picture>
+<picture>https://hlynianka.com.ua/content/images/35/nabir-posudu-2-osoby-rosokhanbilyy-86218762678210_+810a19acc4.png</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000010</barcode>
+<tags>
+<param name="Кількість предметів">12</param>
+<param name="Кількість персон">2</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Тарілка 20 см — 2 шт; Тарілка 30 см — 2 шт; Стакан 0,4 л — 2 шт; Миска 0,4 л — 2 шт; Миска 1,5 л — 1 шт; Піала 0,2 л — 1 шт; Глечик 1,3 л — 1 шт; Підсвічник-блюдце — 1 шт</param>
+<param name="Об’єми та діаметри предметів">20 см; 30 см; 0,4 л; 1,5 л; 0,2 л; 1,3 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">70 см</param>
+<param name="Ширина упаковки">40 см</param>
+<param name="Висота упаковки">42 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічного посуду Росохан Білий</h5><br>Набір керамічного посуду Hlynianka Росохан Білий розрахований на 2 особи. Посуд виконаний у кремово-білому відтінку та підходить для щоденного сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 12</li><li>Кількість персон 2</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>835</id>
+<code>7007-2</code>
+<vendor_code>7007-2</vendor_code>
+<title>Набір керамічного посуду Hlynianka Росохан Білий на 4 особи (7007-2)</title>
+<url>https://hlynianka.com.ua/nabir-posudu-4-osoby-rosokhanbilyy/</url>
+<oldprice>7786</oldprice>
+<price>5990</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-48422112265934_+d1eec530c6.png</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-21443363768805_+2c8e0cc8fd.png</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-21443363768805_+2c8e0cc8fd.png</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-17676727231635_+11f6e2b7bf.png</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-86958273543835_+4f1864daf0.png</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-11628727690757_+81d057afc5.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-58260904437119_+eadecd19a0.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-33046962642681_+0e4d4e665a.png</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-91038096235968_+c8524b9153.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-31299197633764_+c7cd3e9791.png</picture>
+<picture>https://hlynianka.com.ua/content/images/36/nabir-posudu-4-osoby-rosokhanbilyy-65191183785778_+6c96389da5.png</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000027</barcode>
+<tags>
+<param name="Кількість предметів">18</param>
+<param name="Кількість персон">4</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Тарілка 20 см — 4 шт; Тарілка 30 см — 1 шт; Стакан 0,4 л — 4 шт; Миска 0,4 л — 2 шт; Миска 0,9 л — 1 шт; Миска 1,5 л — 1 шт; Піала 0,2 л — 2 шт; Рибниця 28 см — 1 шт; Глечик 1,3 л — 1 шт; Підсвічник-блюдце — 1 шт</param>
+<param name="Об’єми та діаметри предметів">20 см; 30 см; 0,4 л; 1,5 л; 0,2 л; 1,3 л; 28 см</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">70 см</param>
+<param name="Ширина упаковки">40 см</param>
+<param name="Висота упаковки">42 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічного посуду Росохан Білий</h5><br>Набір керамічного посуду Hlynianka Росохан Білий розрахований на 4 особи. Посуд виконаний у кремово-білому відтінку та підходить для щоденного сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 18</li><li>Кількість персон 4</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>836</id>
+<code>7007-3</code>
+<vendor_code>7007-3</vendor_code>
+<title>Набір керамічного посуду Hlynianka Росохан Білий на 6 осіб (7007-3)</title>
+<url>https://hlynianka.com.ua/nabir-posudu-6-osoby-rosokhanbilyy/</url>
+<oldprice>9931</oldprice>
+<price>7640</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-97981922183979_+d127323978.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-47726611833584_+ce40cb0df0.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-78041758466612_+310d7a0b9c.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-45105653132566_+4a82212edb.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-17303749021647_+de5ccb86de.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-93363037307747_+10477b30f8.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-71586910455789_+bf78252cbb.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-84351057793249_+1bca1970d2.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-34363586510266_+4309c96e23.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-35733547319198_+520df03f95.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-66230224047729_+219837ab23.png</picture>
+<picture>https://hlynianka.com.ua/content/images/37/nabir-posudu-6-osoby-rosokhanbilyy-79080783031251_+7893f8314c.jpg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000034</barcode>
+<tags>
+<param name="Кількість предметів">23</param>
+<param name="Кількість персон">6</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Тарілка 20 см — 6 шт; Тарілка 30 см — 1 шт; Стакан 0,4 л — 6 шт; Миска 0,4 л — 2 шт; Миска 0,9 л — 1 шт; Миска 1,5 л — 1 шт; Піала 0,2 л — 2 шт; Таця 24 см — 1 шт; Рибниця 28 см — 1 шт; Глечик 1,3 л — 1 шт; Підсвічник-блюдце — 1 шт</param>
+<param name="Об’єми та діаметри предметів">20 см; 30 см; 0,4 л; 1,5 л; 0,2 л; 1,3 л; 28 см; 0,9 л; 24 см</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">70 см</param>
+<param name="Ширина упаковки">40 см</param>
+<param name="Висота упаковки">42 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічного посуду Росохан Білий</h5><br>Набір керамічного посуду Hlynianka Росохан Білий розрахований на 6 осіб. Посуд виконаний у кремово-білому відтінку та підходить для щоденного сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 23</li><li>Кількість персон 6</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>837</id>
+<code>7007-4</code>
+<vendor_code>7007-4</vendor_code>
+<title>Набір керамічного посуду Hlynianka Росохан Білий на 12 осіб (7007-4)</title>
+<url>https://hlynianka.com.ua/nabir-posudu-12-osoby-rosokhanbilyy/</url>
+<oldprice>14886</oldprice>
+<price>11451</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-68813072727681_+15d4b96892.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-78997007793900_+4a0a18b377.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-77431843234888_+124f1c5961.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-61252366204766_+888be043b9.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-86679130553934_+c499748e9a.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-26645454299472_+1d4575c573.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-42548236403122_+aaff55b6c4.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-90200731281890_+7a8165e01e.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-79190534581501_+27d586649c.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-32633831037255_+8b79bcb956.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-30051485565773_+41ce68e12d.png</picture>
+<picture>https://hlynianka.com.ua/content/images/38/nabir-posudu-12-osoby-rosokhanbilyy-70878348693479_+2b3efe1c01.jpg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000041</barcode>
+<tags>
+<param name="Кількість предметів">36</param>
+<param name="Кількість персон">12</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Тарілка 20 см — 12 шт; Тарілка 30 см — 1 шт; Стакан 0,4 л — 12 шт; Миска 0,4 л — 2 шт; Миска 0,9 л — 2 шт; Миска 1,5 л — 1 шт; Піала 0,2 л — 2 шт; Таця 24 см — 1 шт; Рибниця 28 см — 1 шт; Глечик 1,3 л — 1 шт; Підсвічник-блюдце — 1 шт</param>
+<param name="Об’єми та діаметри предметів">20 см; 30 см; 0,4 л; 1,5 л; 0,2 л; 1,3 л; 28 см; 0,9 л; 24 см</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">70 см</param>
+<param name="Ширина упаковки">40 см</param>
+<param name="Висота упаковки">42 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічного посуду Росохан Білий</h5><br>Набір керамічного посуду Hlynianka Росохан Білий розрахований на 12 осіб. Посуд виконаний у кремово-білому відтінку та підходить для щоденного сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 36</li><li>Кількість персон 12</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>838</id>
+<code>7007-14</code>
+<vendor_code>7007-14</vendor_code>
+<title>Набір столового керамічного посуду Hlynianka Росохан Білий на 2 особи 8 предметів (7007-14)</title>
+<url>https://hlynianka.com.ua/obidniy-nabir-2-rosokhan-bilyy/</url>
+<oldprice>3218</oldprice>
+<price>2475</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/39/obidniy-nabir-2-rosokhan-bilyy-94860606001759_+577c4d8a48.png</picture>
+<picture>https://hlynianka.com.ua/content/images/39/obidniy-nabir-2-rosokhan-bilyy-97053078248259_+baaedab4ba.png</picture>
+<picture>https://hlynianka.com.ua/content/images/39/obidniy-nabir-2-rosokhan-bilyy-17168549332808_+4abc48220a.png</picture>
+<picture>https://hlynianka.com.ua/content/images/39/obidniy-nabir-2-rosokhan-bilyy-58501136726417_+c33bd5b596.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/39/obidniy-nabir-2-rosokhan-bilyy-88476462939124_+b5a8d51246.png</picture>
+<picture>https://hlynianka.com.ua/content/images/39/obidniy-nabir-2-rosokhan-bilyy-67554491529887_+efd7acfb03.png</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000140</barcode>
+<tags>
+<param name="Кількість предметів">8</param>
+<param name="Кількість персон">2</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Тарілка 20 см — 2 шт; Тарілка 23 см — 2 шт; Стакан 0,4 л — 2 шт; Миска 0,4 л — 2 шт</param>
+<param name="Об’єми та діаметри предметів">20 см; 23 см; 0,4 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір столового керамічного посуду Росохан Білий</h5><br>Набір столового керамічного посуду Hlynianka Росохан Білий розрахований на 2 особи. Посуд виконаний у кремово-білому відтінку та підходить для щоденного сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 8</li><li>Кількість персон 2</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>839</id>
+<code>7007-15</code>
+<vendor_code>7007-15</vendor_code>
+<title>Набір столового керамічного посуду Hlynianka Росохан Білий на 4 особи 16 предметів (7007-15)</title>
+<url>https://hlynianka.com.ua/obidniy-nabir-4-rosokhan-bilyy/</url>
+<oldprice>6435</oldprice>
+<price>4950</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/40/obidniy-nabir-4-rosokhan-bilyy-88158176623262_+fe841a0aaa.png</picture>
+<picture>https://hlynianka.com.ua/content/images/40/obidniy-nabir-4-rosokhan-bilyy-42715954518083_+469cd9681d.png</picture>
+<picture>https://hlynianka.com.ua/content/images/40/obidniy-nabir-4-rosokhan-bilyy-39475032578371_+8e08e8f3a2.png</picture>
+<picture>https://hlynianka.com.ua/content/images/40/obidniy-nabir-4-rosokhan-bilyy-17727748797387_+4220e6ed9d.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/40/obidniy-nabir-4-rosokhan-bilyy-24784613350619_+6690d34c4b.png</picture>
+<picture>https://hlynianka.com.ua/content/images/40/obidniy-nabir-4-rosokhan-bilyy-47872466190159_+2450e3c1f4.png</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000157</barcode>
+<tags>
+<param name="Кількість предметів">16</param>
+<param name="Кількість персон">4</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Тарілка 20 см — 4 шт; Тарілка 23 см — 4 шт; Стакан 0,4 л — 4 шт; Миска 0,4 л — 4 шт</param>
+<param name="Об’єми та діаметри предметів">20 см; 23 см; 0,4 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір столового керамічного посуду Росохан Білий</h5><br>Набір столового керамічного посуду Hlynianka Росохан Білий розрахований на 4 особи. Посуд виконаний у кремово-білому відтінку та підходить для щоденного сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 16</li><li>Кількість персон 4</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>840</id>
+<code>7007-16</code>
+<vendor_code>7007-16</vendor_code>
+<title>Набір столового керамічного посуду Hlynianka Росохан Білий на 6 осіб 24 предмети (7007-16)</title>
+<url>https://hlynianka.com.ua/obidniy-nabir-6-rosokhan-bilyy/</url>
+<oldprice>9653</oldprice>
+<price>7425</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/41/obidniy-nabir-6-rosokhan-bilyy-94693284851567_+77520ea1c6.png</picture>
+<picture>https://hlynianka.com.ua/content/images/41/obidniy-nabir-6-rosokhan-bilyy-89370647436431_+f91fba89c8.png</picture>
+<picture>https://hlynianka.com.ua/content/images/41/obidniy-nabir-6-rosokhan-bilyy-29987749953130_+ea19e91ca5.png</picture>
+<picture>https://hlynianka.com.ua/content/images/41/obidniy-nabir-6-rosokhan-bilyy-25028345443133_+1b5776613c.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/41/obidniy-nabir-6-rosokhan-bilyy-46307828838083_+6c1da9eba6.png</picture>
+<picture>https://hlynianka.com.ua/content/images/41/obidniy-nabir-6-rosokhan-bilyy-59824089982664_+4308547635.png</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000164</barcode>
+<tags>
+<param name="Кількість предметів">24</param>
+<param name="Кількість персон">6</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Тарілка 20 см — 6 шт; Тарілка 23 см — 6 шт; Стакан 0,4 л — 6 шт; Миска 0,4 л — 6 шт</param>
+<param name="Об’єми та діаметри предметів">20 см; 23 см; 0,4 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">70 см</param>
+<param name="Ширина упаковки">42 см</param>
+<param name="Висота упаковки">40 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір столового керамічного посуду Росохан Білий</h5><br>Набір столового керамічного посуду Hlynianka Росохан Білий розрахований на 6 осіб. Посуд виконаний у кремово-білому відтінку та підходить для щоденного сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 24</li><li>Кількість персон 6</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>841</id>
+<code>7007-13</code>
+<vendor_code>7007-13</vendor_code>
+<title>Набір керамічного посуду для подачі страв Hlynianka Росохан Білий 9 предметів (7007-13)</title>
+<url>https://hlynianka.com.ua/nabir-dlya-podachi-strav-rosokhan-bilyy/</url>
+<oldprice>4025</oldprice>
+<price>3097</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/42/nabir-dlya-podachi-strav-rosokhan-bilyy-11466162531911_+50f358abbe.png</picture>
+<picture>https://hlynianka.com.ua/content/images/42/nabir-dlya-podachi-strav-rosokhan-bilyy-95971965769323_+a7b2d2392b.png</picture>
+<picture>https://hlynianka.com.ua/content/images/42/nabir-dlya-podachi-strav-rosokhan-bilyy-25681853766996_+0b4f57ccd7.png</picture>
+<picture>https://hlynianka.com.ua/content/images/42/nabir-dlya-podachi-strav-rosokhan-bilyy-86188735417603_+2bb77b726d.png</picture>
+<picture>https://hlynianka.com.ua/content/images/42/nabir-dlya-podachi-strav-rosokhan-bilyy-50653414971624_+4aebe4af63.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/42/nabir-dlya-podachi-strav-rosokhan-bilyy-61631837433594_+d140d262f1.png</picture>
+<picture>https://hlynianka.com.ua/content/images/42/nabir-dlya-podachi-strav-rosokhan-bilyy-31245829185292_+e58dba2912.jpg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000133</barcode>
+<tags>
+<param name="Кількість предметів">9</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Рибниця 28 см — 1 шт; Миска 0,4 л — 2 шт; Миска 0,9 л — 2 шт; Миска 1,5 л — 1 шт; Піала 0,2 л — 2 шт; Таця 24 см — 1 шт</param>
+<param name="Об’єми та діаметри предметів">28 см; 0,4 л; 0,9 л; 1,5 л; 0,2 л; 24 см</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічного посуду для подачі страв Росохан Білий</h5><br>Набір керамічного посуду Hlynianka Росохан Білий призначений для сервірування та подачі різних страв. Посуд виконаний у кремово-білому відтінку.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 9</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>842</id>
+<code>7007-11</code>
+<vendor_code>7007-11</vendor_code>
+<title>Набір керамічного посуду для напоїв Hlynianka Росохан Білий 13 предметів (7007-11)</title>
+<url>https://hlynianka.com.ua/nabir-dlya-napoyiv-6-osib-rosokhan-bilyy/</url>
+<oldprice>3861</oldprice>
+<price>2970</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/43/nabir-dlya-napoyiv-6-osib-rosokhan-bilyy-95480494798246_+afb26fb230.png</picture>
+<picture>https://hlynianka.com.ua/content/images/43/nabir-dlya-napoyiv-6-osib-rosokhan-bilyy-89949203075589_+2cb361bd72.png</picture>
+<picture>https://hlynianka.com.ua/content/images/43/nabir-dlya-napoyiv-6-osib-rosokhan-bilyy-97288171752233_+36b1bb5cbc.png</picture>
+<picture>https://hlynianka.com.ua/content/images/43/nabir-dlya-napoyiv-6-osib-rosokhan-bilyy-44367116279558_+e3ae5b1dd8.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/43/nabir-dlya-napoyiv-6-osib-rosokhan-bilyy-65165924279916_+4e254df6a0.jpg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000119</barcode>
+<tags>
+<param name="Кількість предметів">13</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Чарка 0,15 л — 6 шт; Склянка 0,4 л — 6 шт; Глечик 1,3 л — 1 шт</param>
+<param name="Об’єми предметів">0,15 л; 0,4 л; 1,3 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічного посуду для напоїв</h5><br>Набір керамічного посуду для напоїв Hlynianka Росохан Білий виконаний у кремово-білому відтінку та підходить для сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 13</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>843</id>
+<code>7007-12</code>
+<vendor_code>7007-12</vendor_code>
+<title>Чайний набір керамічний Hlynianka Росохан Білий 13 предметів (7007-12)</title>
+<url>https://hlynianka.com.ua/chaynyy-nabir-rosokhan-bilyy/</url>
+<oldprice>3847</oldprice>
+<price>2959</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/44/chaynyy-nabir-rosokhan-bilyy-71470687901410_+364d18cb06.png</picture>
+<picture>https://hlynianka.com.ua/content/images/44/chaynyy-nabir-rosokhan-bilyy-85694357535832_+b1dadb2aae.png</picture>
+<picture>https://hlynianka.com.ua/content/images/44/chaynyy-nabir-rosokhan-bilyy-52357118725812_+38609b793d.png</picture>
+<picture>https://hlynianka.com.ua/content/images/44/chaynyy-nabir-rosokhan-bilyy-21061199595874_+c0faa56fd0.png</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000126</barcode>
+<tags>
+<param name="Кількість предметів">13</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Чашка 0,25 л — 6 шт; Блюдце 12 см — 6 шт; Чайник 0,7 л — 1 шт</param>
+<param name="Об’єми та діаметри предметів">0,25 л; 12 см; 0,7 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Чайний набір Росохан Білий</h5><br>Керамічний чайний набір Hlynianka Росохан Білий виконаний у кремово-білому відтінку та призначений для сервірування чаю.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 13</li><li>Об’єм чашки 0,25 л</li><li>Діаметр блюдця 12 см</li><li>Об’єм чайника 0,7 л</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>844</id>
+<code>7007-6</code>
+<vendor_code>7007-6</vendor_code>
+<title>Набір керамічних склянок Hlynianka Росохан Білий 0,4 л 6 шт (7007-6)</title>
+<url>https://hlynianka.com.ua/nabir-stakaniv-rosokhan-bilyy/</url>
+<oldprice>1673</oldprice>
+<price>1287</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/45/nabir-stakaniv-rosokhan-bilyy-58023120432213_+78f2fd4b51.png</picture>
+<picture>https://hlynianka.com.ua/content/images/45/nabir-stakaniv-rosokhan-bilyy-30330679615280_+fa850ceda3.png</picture>
+<picture>https://hlynianka.com.ua/content/images/45/nabir-stakaniv-rosokhan-bilyy-64136296292188_+5a01534511.png</picture>
+<picture>https://hlynianka.com.ua/content/images/45/nabir-stakaniv-rosokhan-bilyy-39719041231865_+ef50fc8469.jpg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000065</barcode>
+<tags>
+<param name="Кількість предметів">6</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Склянка 0,4 л — 6 шт</param>
+<param name="Об’єм предметів">0,4 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічних склянок Росохан Білий</h5><br>Набір керамічних склянок Hlynianka Росохан Білий виконаний у кремово-білому відтінку. Об’єм однієї склянки становить 0,4 л. Набір підходить для сервірування столу та подачі напоїв.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 6</li><li>Об’єм 0,4 л</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>845</id>
+<code>7007-5</code>
+<vendor_code>7007-5</vendor_code>
+<title>Набір керамічних склянок Hlynianka Росохан Білий 0,4 л 6 шт (7007-6)</title>
+<url>https://hlynianka.com.ua/nabir-charok-rosokhan-bilyy/</url>
+<oldprice>1373</oldprice>
+<price>1056</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/46/nabir-charok-rosokhan-bilyy-96506960369435_+64aec55826.png</picture>
+<picture>https://hlynianka.com.ua/content/images/46/nabir-charok-rosokhan-bilyy-18674287167334_+d158ff63cb.png</picture>
+<picture>https://hlynianka.com.ua/content/images/46/nabir-charok-rosokhan-bilyy-38065598637480_+f4ec1d98e9.png</picture>
+<picture>https://hlynianka.com.ua/content/images/46/nabir-charok-rosokhan-bilyy-14548068197517_+2c7f2334af.jpg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000058</barcode>
+<tags>
+<param name="Кількість предметів">6</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Чарка 0,15 л — 6 шт</param>
+<param name="Об’єм предметів">0,15 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічних чарок Росохан Білий</h5><br>Набір керамічних чарок Hlynianka Росохан Білий виконаний у кремово-білому відтінку. Об’єм однієї чарки становить 0,15 л. Набір підходить для сервірування столу та подачі напоїв.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 6</li><li>Об’єм 0,15 л</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>846</id>
+<code>7007-7</code>
+<vendor_code>7007-7</vendor_code>
+<title>Набір керамічних чашок Hlynianka Росохан Білий 0,45 л 6 шт (7007-7)</title>
+<url>https://hlynianka.com.ua/nabir-chashok-vysokykh-rosokhan-bilyy/</url>
+<oldprice>2145</oldprice>
+<price>1650</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/47/nabir-chashok-vysokykh-rosokhan-bilyy-57065310683803_+b3ad71b78c.png</picture>
+<picture>https://hlynianka.com.ua/content/images/47/nabir-chashok-vysokykh-rosokhan-bilyy-66777726287511_+e0370eeb8e.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/47/nabir-chashok-vysokykh-rosokhan-bilyy-81558699008043_+9adbd7dab9.png</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000072</barcode>
+<tags>
+<param name="Кількість предметів">6</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Чашка висока 0,45 л — 6 шт</param>
+<param name="Об’єми предметів">0,45 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір високих керамічних чашок</h5><br>Набір високих керамічних чашок Hlynianka Росохан Білий виконаний у кремово-білому відтінку та підходить для сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 6</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>847</id>
+<code>7007-8</code>
+<vendor_code>7007-8</vendor_code>
+<title>Набір керамічних чашок Hlynianka Росохан Білий широкі 0,45 л 6 шт (7007-8)</title>
+<url>https://hlynianka.com.ua/nabir-chashok-shyrokykh-rosokhan-bilyy/</url>
+<oldprice>2145</oldprice>
+<price>1650</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/48/nabir-chashok-shyrokykh-rosokhan-bilyy-15435065846107_+4b14cc950d.png</picture>
+<picture>https://hlynianka.com.ua/content/images/48/nabir-chashok-shyrokykh-rosokhan-bilyy-64197891363739_+25fad7c4af.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/48/nabir-chashok-shyrokykh-rosokhan-bilyy-51494786404350_+c2bd31409b.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/48/nabir-chashok-shyrokykh-rosokhan-bilyy-87176736266408_+a503db57b8.jpg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000089</barcode>
+<tags>
+<param name="Кількість предметів">6</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Чашка широка 0,45 л — 6 шт</param>
+<param name="Об’єми предметів">0,45 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір широких керамічних чашок</h5><br>Набір широких керамічних чашок Hlynianka Росохан Білий виконаний у кремово-білому відтінку та підходить для сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 6</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>848</id>
+<code>7007-9</code>
+<vendor_code>7007-9</vendor_code>
+<title>Набір керамічних чашок Hlynianka Росохан Білий широкі 0,45 л 6 шт (7007-8)</title>
+<url>https://hlynianka.com.ua/nabir-chashok-shyrokykh-rosokhan-bilyy/</url>
+<oldprice>1973</oldprice>
+<price>1518</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/49/nabir-bulyonnyts-rosokhan-bilyy-4-64570418756231_+bc41432622.png</picture>
+<picture>https://hlynianka.com.ua/content/images/49/nabir-bulyonnyts-rosokhan-bilyy-4-63614772201281_+18564ff7c0.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/49/nabir-bulyonnyts-rosokhan-bilyy-4-60553711583623_+79520590fe.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/49/nabir-bulyonnyts-rosokhan-bilyy-4-86390299336589_+69ce8cbcfa.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/49/nabir-bulyonnyts-rosokhan-bilyy-4-67438866814296_+ccd42d9cf3.jpeg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000096</barcode>
+<tags>
+<param name="Кількість предметів">4</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Бульйонниця 0,6 л — 4 шт</param>
+<param name="Об’єми предметів">0,6 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічних бульйонниць</h5><br>Набір керамічних бульйонниць Hlynianka Росохан Білий виконаний у кремово-білому відтінку та підходить для сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 4</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+<offer>
+<id>849</id>
+<code>7007-10</code>
+<vendor_code>7007-10</vendor_code>
+<title>Набір керамічних бульйонниць Hlynianka Росохан Білий 0,6 л 6 шт (7007-10)</title>
+<url>https://hlynianka.com.ua/nabir-bulyonnyts-rosokhan-bilyy-6/</url>
+<oldprice>2960</oldprice>
+<price>2277</price>
+<currencyId>UAH</currencyId>
+<image_link>
+<picture>https://hlynianka.com.ua/content/images/50/nabir-bulyonnyts-rosokhan-bilyy-6-80376594725694_+248c8759ba.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/50/nabir-bulyonnyts-rosokhan-bilyy-6-61526259529943_+31600e31d8.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/50/nabir-bulyonnyts-rosokhan-bilyy-6-73283175764232_+d008f98718.jpg</picture>
+<picture>https://hlynianka.com.ua/content/images/50/nabir-bulyonnyts-rosokhan-bilyy-6-29289211031695_+7dcb9fe411.png</picture>
+<picture>https://hlynianka.com.ua/content/images/50/nabir-bulyonnyts-rosokhan-bilyy-6-94466315743655_+9ff89a203b.jpeg</picture>
+</image_link>
+<brand>Hlynianka</brand>
+<category>Набори Колекції Росохан Білий</category>
+<category_id>1105</category_id>
+<availability>Є в наявності</availability>
+<barcode>2907007000102</barcode>
+<tags>
+<param name="Кількість предметів">6</param>
+<param name="Матеріал">Кераміка</param>
+<param name="Колекція">Росохан Білий</param>
+<param name="Колір">Кремово-білий</param>
+<param name="Комплектація">Бульйонниця 0,6 л — 6 шт</param>
+<param name="Об’єми предметів">0,6 л</param>
+<param name="Посудомийна машина">Заборонено</param>
+<param name="Мікрохвильова піч">Дозволено</param>
+<param name="Духова шафа">Дозволено</param>
+<param name="Довжина упаковки">40 см</param>
+<param name="Ширина упаковки">35 см</param>
+<param name="Висота упаковки">29 см</param>
+</tags>
+<description>
+<![CDATA[<h5>Набір керамічних бульйонниць</h5><br>Набір керамічних бульйонниць Hlynianka Росохан Білий виконаний у кремово-білому відтінку та підходить для сервірування столу.<br><h5>Основні характеристики</h5><br><ul><li>Матеріал кераміка</li><li>Колекція Росохан Білий</li><li>Кількість предметів 6</li><li>Посудомийна машина заборонено</li><li>Мікрохвильова піч дозволено</li><li>Духова шафа дозволено</li></ul>]]>
+</description>
+</offer>
+</offers>
+</shop>
+</yml_catalog>
